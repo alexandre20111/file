@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<!-- <meta http-equiv="refresh" content="3"> -->
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+	<link rel="stylesheet" type="text/css" href="./assets/css/style2.css">
+	<title>Auto</title>
+</head>
+<body>
+
+<header>
+	<article class="first-line">
+		<h1>Boom Player</h1>
+		<div class="base">
+			<!-- Search -->
+			<div class="search">
+				<i class="bi bi-search"></i>
+			</div>
+
+			<!-- sort -->
+			<div class="sort">
+				<i class="bi bi-sort-down"></i>
+			</div>
+
+			<!-- settings -->
+			<div class="settings">
+				<a href="./assets/html/settings.html">
+					<i class="bi bi-gear-wide-connected"></i>
+				</a>
+			</div>
+		</div>
+	</article>
+
+	<nav>
+		<a href="#videos"> <i class="bi bi-file-earmark-play"></i> Videos</a>
+		<a href="#songs"> <i class="bi bi-file-earmark-music"></i> Songs</a>
+		<a href="#folders"> <i class="bi bi-folder"></i> Folders</a>
+	</nav>
+</header>
+
+<main>
+	<section class="videos row" id="videos">
+		<p>Go on "Folders" to select videos files</p>
+
+		<!-- <video class="col" src="./assets/video/video1.mp4" controls></video> -->
+	</section>
+	
+	<section class="songs" id="songs">
+		<p>Go on "Folders" to select musics files</p>
+	</section>
+	
+	<section class="folders" id="folders">
+		<input type="file" id="fileInput" accept="video/*,audio/*" multiple>
+	</section>
+</main>
+
+<script src="./assets/js/script.js"></script>
+<script src="./assets/js/fille-access.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>

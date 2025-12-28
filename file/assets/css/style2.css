@@ -1,0 +1,80 @@
+
+*{
+	margin: 0;
+	padding: 0;
+	color: white;
+}
+
+body{
+	background: black;
+}
+
+i{
+	cursor: pointer;
+}
+
+/* First-line */
+
+.first-line, .base, nav{
+	display: flex;
+	align-items: center;
+}
+
+.first-line{
+	justify-content: space-between;
+	padding: 15px;
+}
+
+.base{
+	gap: 15px;
+}
+
+.base i{
+	font-size: 23px;
+}
+
+/*Navigation*/
+
+nav{
+	justify-content: space-around;
+	margin-bottom: 20px;
+}
+
+nav a{
+	text-decoration: none;
+	color: white;
+	background: #ffffff29;
+	padding: 7px 17px;
+	font-size: 17px;
+	border-radius: 17px;
+}
+
+nav a:hover{
+	text-decoration: underline;
+}
+
+nav a:focus{
+	background: blue;
+	text-decoration: none;
+}
+
+/*Main*/
+
+#songs, #videos{
+	text-align: center;
+	font-size: 17px;
+	/*height: 100vh;*/
+}
+
+#videos video{
+	height: 276px;
+	margin-bottom: 10px;
+}
+
+#fileInput{
+	display: block;
+  	text-align: center;
+  	font-size: 20px;
+}
+
+@media(max-width:)
